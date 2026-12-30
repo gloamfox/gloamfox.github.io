@@ -6,7 +6,7 @@
   <link href="https://gloamfox.com/atom.xml" rel="self"/>
   
   <link href="https://gloamfox.com/"/>
-  <updated>2026-11-19T02:28:01.566Z</updated>
+  <updated>2026-12-30T02:15:04.167Z</updated>
   <id>https://gloamfox.com/</id>
   
   <author>
@@ -17,11 +17,45 @@
   <generator uri="https://hexo.io/">Hexo</generator>
   
   <entry>
+    <title>人工智能训练师（高级）实操题通关手册（一）：环境搭建</title>
+    <link href="https://gloamfox.com/20261221154544.html"/>
+    <id>https://gloamfox.com/20261221154544.html</id>
+    <published>2026-12-21T15:45:44.000Z</published>
+    <updated>2026-12-30T02:15:04.167Z</updated>
+    
+    
+      
+      
+        
+        
+    <summary type="html">&lt;p&gt;备考人工智能训练师实操题，第一步不是急着刷题，而是先把本地环境搭好。环境顺了，后面的题目、素材和代码才能跑起来。&lt;/p&gt;
+&lt;h2 id=&quot;题库下载&quot;&gt;&lt;a href=&quot;#题库下载&quot; class=&quot;headerlink&quot;</summary>
+        
+      
+    
+    
+    
+    <category term="人工智能训练师" scheme="https://gloamfox.com/categories/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E8%AE%AD%E7%BB%83%E5%B8%88/"/>
+    
+    
+    <category term="人工智能训练师" scheme="https://gloamfox.com/tags/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E8%AE%AD%E7%BB%83%E5%B8%88/"/>
+    
+    <category term="环境配置" scheme="https://gloamfox.com/tags/%E7%8E%AF%E5%A2%83%E9%85%8D%E7%BD%AE/"/>
+    
+    <category term="Python" scheme="https://gloamfox.com/tags/Python/"/>
+    
+    <category term="Jupyter" scheme="https://gloamfox.com/tags/Jupyter/"/>
+    
+    <category term="备考" scheme="https://gloamfox.com/tags/%E5%A4%87%E8%80%83/"/>
+    
+  </entry>
+  
+  <entry>
     <title>一张图片搞定多尺寸图片：CDN 图片处理</title>
     <link href="https://gloamfox.com/20261118111512.html"/>
     <id>https://gloamfox.com/20261118111512.html</id>
     <published>2026-11-18T11:15:12.000Z</published>
-    <updated>2026-11-19T02:28:01.566Z</updated>
+    <updated>2026-12-30T02:15:04.167Z</updated>
     
     
       
@@ -49,7 +83,7 @@
     <link href="https://gloamfox.com/20261025112727.html"/>
     <id>https://gloamfox.com/20261025112727.html</id>
     <published>2026-10-25T11:27:27.000Z</published>
-    <updated>2026-11-19T02:28:01.564Z</updated>
+    <updated>2026-12-30T02:15:04.165Z</updated>
     
     
       
@@ -80,7 +114,7 @@
     <link href="https://gloamfox.com/20261025105045.html"/>
     <id>https://gloamfox.com/20261025105045.html</id>
     <published>2026-10-25T10:50:45.000Z</published>
-    <updated>2026-11-19T02:28:01.567Z</updated>
+    <updated>2026-12-30T02:15:04.167Z</updated>
     
     
       
@@ -108,7 +142,7 @@
     <link href="https://gloamfox.com/20261009101231.html"/>
     <id>https://gloamfox.com/20261009101231.html</id>
     <published>2026-10-09T10:12:31.000Z</published>
-    <updated>2026-11-19T02:28:01.566Z</updated>
+    <updated>2026-12-30T02:15:04.167Z</updated>
     
     
       
@@ -140,7 +174,7 @@
     <link href="https://gloamfox.com/20260922162511.html"/>
     <id>https://gloamfox.com/20260922162511.html</id>
     <published>2026-09-22T16:25:11.000Z</published>
-    <updated>2026-11-19T02:28:01.567Z</updated>
+    <updated>2026-12-30T02:15:04.168Z</updated>
     
     
       
@@ -171,7 +205,7 @@
     <link href="https://gloamfox.com/20260914103947.html"/>
     <id>https://gloamfox.com/20260914103947.html</id>
     <published>2026-09-14T10:39:47.000Z</published>
-    <updated>2026-11-19T02:28:01.566Z</updated>
+    <updated>2026-12-30T02:15:04.166Z</updated>
     
     
       
@@ -203,7 +237,7 @@
     <link href="https://gloamfox.com/20260914094203.html"/>
     <id>https://gloamfox.com/20260914094203.html</id>
     <published>2026-09-14T09:42:03.000Z</published>
-    <updated>2026-11-19T02:28:01.566Z</updated>
+    <updated>2026-12-30T02:15:04.166Z</updated>
     
     
       
@@ -234,7 +268,7 @@
     <link href="https://gloamfox.com/20260908173109.html"/>
     <id>https://gloamfox.com/20260908173109.html</id>
     <published>2026-09-08T17:31:09.000Z</published>
-    <updated>2026-11-19T02:28:01.568Z</updated>
+    <updated>2026-12-30T02:15:04.168Z</updated>
     
     
       
@@ -263,7 +297,7 @@
     <link href="https://gloamfox.com/20260908145757.html"/>
     <id>https://gloamfox.com/20260908145757.html</id>
     <published>2026-09-08T14:57:57.000Z</published>
-    <updated>2026-11-19T02:28:01.563Z</updated>
+    <updated>2026-12-30T02:15:04.165Z</updated>
     
     
       
@@ -293,7 +327,7 @@
     <link href="https://gloamfox.com/20260902142533.html"/>
     <id>https://gloamfox.com/20260902142533.html</id>
     <published>2026-09-02T14:25:33.000Z</published>
-    <updated>2026-11-19T02:28:01.568Z</updated>
+    <updated>2026-12-30T02:15:04.168Z</updated>
     
     
       
@@ -320,7 +354,7 @@
     <link href="https://gloamfox.com/20260819145550.html"/>
     <id>https://gloamfox.com/20260819145550.html</id>
     <published>2026-08-19T14:55:50.000Z</published>
-    <updated>2026-11-19T02:28:01.568Z</updated>
+    <updated>2026-12-30T02:15:04.168Z</updated>
     
     
       
@@ -352,7 +386,7 @@
     <link href="https://gloamfox.com/20260812165206.html"/>
     <id>https://gloamfox.com/20260812165206.html</id>
     <published>2026-08-12T16:52:06.000Z</published>
-    <updated>2026-11-19T02:28:01.564Z</updated>
+    <updated>2026-12-30T02:15:04.165Z</updated>
     
     
       
@@ -383,7 +417,7 @@
     <link href="https://gloamfox.com/20260810162634.html"/>
     <id>https://gloamfox.com/20260810162634.html</id>
     <published>2026-08-10T16:26:34.000Z</published>
-    <updated>2026-11-19T02:28:01.567Z</updated>
+    <updated>2026-12-30T02:15:04.167Z</updated>
     
     
       
@@ -417,7 +451,7 @@
     <link href="https://gloamfox.com/20260809164332.html"/>
     <id>https://gloamfox.com/20260809164332.html</id>
     <published>2026-08-09T16:43:32.000Z</published>
-    <updated>2026-11-19T02:28:01.569Z</updated>
+    <updated>2026-12-30T02:15:04.168Z</updated>
     
     
       
@@ -448,7 +482,7 @@
     <link href="https://gloamfox.com/20260806105303.html"/>
     <id>https://gloamfox.com/20260806105303.html</id>
     <published>2026-08-06T10:53:03.000Z</published>
-    <updated>2026-11-19T02:28:01.568Z</updated>
+    <updated>2026-12-30T02:15:04.168Z</updated>
     
     
       
@@ -477,7 +511,7 @@
     <link href="https://gloamfox.com/20260805131423.html"/>
     <id>https://gloamfox.com/20260805131423.html</id>
     <published>2026-08-05T13:14:23.000Z</published>
-    <updated>2026-11-19T02:28:01.563Z</updated>
+    <updated>2026-12-30T02:15:04.164Z</updated>
     
     
       
@@ -504,7 +538,7 @@
     <link href="https://gloamfox.com/20260805091111.html"/>
     <id>https://gloamfox.com/20260805091111.html</id>
     <published>2026-08-05T09:11:11.000Z</published>
-    <updated>2026-11-19T02:28:01.566Z</updated>
+    <updated>2026-12-30T02:15:04.166Z</updated>
     
     
       
@@ -531,7 +565,7 @@
     <link href="https://gloamfox.com/20260804135844.html"/>
     <id>https://gloamfox.com/20260804135844.html</id>
     <published>2026-08-04T13:58:44.000Z</published>
-    <updated>2026-11-19T02:28:01.567Z</updated>
+    <updated>2026-12-30T02:15:04.168Z</updated>
     
     
       
@@ -557,7 +591,7 @@
     <link href="https://gloamfox.com/20260803151022.html"/>
     <id>https://gloamfox.com/20260803151022.html</id>
     <published>2026-08-03T15:10:22.000Z</published>
-    <updated>2026-11-19T02:28:01.567Z</updated>
+    <updated>2026-12-30T02:15:04.167Z</updated>
     
     
       
@@ -578,41 +612,6 @@
     <category term="网络配置" scheme="https://gloamfox.com/tags/%E7%BD%91%E7%BB%9C%E9%85%8D%E7%BD%AE/"/>
     
     <category term="VPN协议" scheme="https://gloamfox.com/tags/VPN%E5%8D%8F%E8%AE%AE/"/>
-    
-  </entry>
-  
-  <entry>
-    <title>OpenVPN Docker 容器多站点互联与宿主机访问问题排查实录</title>
-    <link href="https://gloamfox.com/20260801102416.html"/>
-    <id>https://gloamfox.com/20260801102416.html</id>
-    <published>2026-08-01T10:24:16.000Z</published>
-    <updated>2026-11-19T02:28:01.564Z</updated>
-    
-    
-      
-      
-        
-        
-    <summary type="html">&lt;p&gt;用Docker部署OpenVPN服务端，让几台机器之间能够互相访问，结果在“宿主机访问VPN客户端”这一步卡住了整整一个下午。&lt;/p&gt;
-&lt;p&gt;容器内能ping通，宿主机却死活不通。&lt;code&gt;traceroute&lt;/code&gt;显示数据包到了容器门口就消失了……&lt;/p&gt;
-&lt;p</summary>
-        
-      
-    
-    
-    
-    <category term="系统运维" scheme="https://gloamfox.com/categories/%E7%B3%BB%E7%BB%9F%E8%BF%90%E7%BB%B4/"/>
-    
-    
-    <category term="Docker" scheme="https://gloamfox.com/tags/Docker/"/>
-    
-    <category term="OpenVPN" scheme="https://gloamfox.com/tags/OpenVPN/"/>
-    
-    <category term="网络配置" scheme="https://gloamfox.com/tags/%E7%BD%91%E7%BB%9C%E9%85%8D%E7%BD%AE/"/>
-    
-    <category term="iptables" scheme="https://gloamfox.com/tags/iptables/"/>
-    
-    <category term="SNAT" scheme="https://gloamfox.com/tags/SNAT/"/>
     
   </entry>
   
